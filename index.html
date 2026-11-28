@@ -306,14 +306,14 @@ footer{background:#070a10;border-top:1px solid var(--linha);}
 @media (prefers-reduced-motion:reduce){.hero-galeria{animation:none;}}
 
 /* ===== PR 3D girando (padrão AW) ===== */
-.pr-orbit{position:absolute;top:-150px;right:-50px;width:210px;height:210px;z-index:5;transform-style:preserve-3d;transform:translateZ(110px);pointer-events:none;}
+.pr-orbit{position:absolute;top:5px;left:calc(50% - 105px);width:210px;height:210px;z-index:5;transform-style:preserve-3d;transform:translateZ(110px);pointer-events:none;}
 .pr-core{position:absolute;left:50%;top:50%;width:112px;height:112px;margin:-56px 0 0 -56px;transform-style:preserve-3d;animation:prSpin 14s linear infinite;}
 @keyframes prSpin{0%{transform:rotateY(0deg) rotateX(18deg);}100%{transform:rotateY(360deg) rotateX(18deg);}}
-.pr-face{position:absolute;inset:0;border-radius:14px;border:1px solid rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-family:'Sora',sans-serif;font-weight:800;font-size:26px;letter-spacing:1px;color:#fff;backdrop-filter:blur(4px);}
-.pf1{background:linear-gradient(135deg,rgba(59,110,246,0.75),rgba(59,110,246,0.25));transform:translateZ(56px);box-shadow:0 0 40px rgba(59,110,246,0.5);}
-.pf2{background:linear-gradient(135deg,rgba(242,169,59,0.8),rgba(242,169,59,0.25));transform:rotateY(90deg) translateZ(56px);box-shadow:0 0 40px rgba(242,169,59,0.45);color:#0a0d14;}
-.pf3{background:linear-gradient(135deg,rgba(59,110,246,0.55),rgba(19,24,38,0.8));transform:rotateY(180deg) translateZ(56px);}
-.pf4{background:linear-gradient(135deg,rgba(242,169,59,0.55),rgba(19,24,38,0.8));transform:rotateY(-90deg) translateZ(56px);color:#0a0d14;}
+.pr-face{position:absolute;inset:0;border-radius:14px;border:1px solid rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-family:'Sora',sans-serif;font-weight:800;font-size:40px;letter-spacing:2px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,0.35);backface-visibility:hidden;-webkit-backface-visibility:hidden;}
+.pf1{background:linear-gradient(135deg,rgba(59,110,246,0.95),rgba(30,60,160,0.85));transform:translateZ(56px);box-shadow:0 0 40px rgba(59,110,246,0.5);}
+.pf2{background:linear-gradient(135deg,rgba(242,169,59,0.98),rgba(200,130,30,0.9));transform:rotateY(90deg) translateZ(56px);box-shadow:0 0 40px rgba(242,169,59,0.45);color:#0a0d14;}
+.pf3{background:linear-gradient(135deg,rgba(59,110,246,0.9),rgba(30,60,160,0.8));transform:rotateY(180deg) translateZ(56px);}
+.pf4{background:linear-gradient(135deg,rgba(242,169,59,0.95),rgba(200,130,30,0.85));transform:rotateY(-90deg) translateZ(56px);color:#0a0d14;}
 .pr-ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(255,255,255,0.18);transform-style:preserve-3d;}
 .pr-ring1{width:190px;height:190px;margin:-95px 0 0 -95px;transform:rotateX(75deg);animation:prRing 20s linear infinite;}
 .pr-ring2{width:236px;height:236px;margin:-118px 0 0 -118px;border-color:rgba(242,169,59,0.3);transform:rotateX(75deg) rotateZ(40deg);animation:prRing 28s linear infinite reverse;}
@@ -387,9 +387,9 @@ footer{background:#070a10;border-top:1px solid var(--linha);}
           <div class="pr-dot"></div>
           <div class="pr-core">
             <div class="pr-face pf1">PR</div>
-            <div class="pr-face pf2">TUR</div>
+            <div class="pr-face pf2">PR</div>
             <div class="pr-face pf3">PR</div>
-            <div class="pr-face pf4">TUR</div>
+            <div class="pr-face pf4">PR</div>
           </div>
         </div>
       </div>
