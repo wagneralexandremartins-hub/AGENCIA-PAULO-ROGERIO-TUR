@@ -70,9 +70,11 @@ Ponto de referência do que já foi feito e do que falta. Atualize esta seção 
 - Seção "Como funciona" (3 passos) e barra fixa "Pedir orçamento" no celular.
 - Links internos sem `#` na URL, com rolagem suave.
 - Criados este README e a skill do projeto em `.claude/skills/`.
+- Seção de guias: adicionada a **PriscilaTur** como guia associada (pacotes e turismo para outras cidades); título trocado para "Guias associados e parceiros".
 
 ### Pendente
 
+- PriscilaTur: informar WhatsApp/Instagram dela para colocar no card e, se quiser, uma foto ou logo.
 - Confirmar qual é o WhatsApp oficial da agência. Hoje o site usa (35) 9 9885-1441; o antigo site Roteiros usava (35) 9 8895-1441 (dígitos 8 e 9 trocados).
 - Decidir o destino do domínio `roteirospocosdecaldas.com.br` (hoje fora do ar; o conteúdo já foi incorporado a este site). Se for mantido, avisar no site; se não, redirecionar para cá.
 - Conferir o site em outros aparelhos (celular, tablet, outros navegadores) e anotar ajustes.
