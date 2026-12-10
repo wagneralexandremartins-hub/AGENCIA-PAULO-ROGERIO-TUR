@@ -11,6 +11,7 @@ Site da **Agência Paulo Rogério Tur** (PRM Turismo): passeios guiados, excurs�
 | Caminho | O que é |
 | --- | --- |
 | `index.html` | O site inteiro (HTML, CSS e JavaScript em um único arquivo). É o que vai ao ar. |
+| `homenagem/` | Página da homenagem da Câmara Municipal, com fotos e vídeo. |
 | `imagens/` | Fotos usadas no site e na galeria. |
 | `videos/` | Vídeos da galeria (mp4). |
 | `favicon.svg` | Ícone da aba do navegador. |
@@ -60,6 +61,9 @@ Se o site sair do ar, verifique primeiro, nesta ordem:
 Ponto de referência do que já foi feito e do que falta. Atualize esta seção a cada rodada de mudanças (data, o que mudou, o que ficou pendente).
 
 ### Feito
+
+**10/12/2026**
+- Página `homenagem/` (voto de congratulações da Câmara ao Paulo Rogério), com destaque na página inicial e no menu.
 
 **27/11/2026**
 - Site voltou ao ar depois da renovação do domínio no Registro.br.

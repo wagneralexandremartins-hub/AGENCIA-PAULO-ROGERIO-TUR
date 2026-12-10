@@ -320,6 +320,11 @@ footer{background:#070a10;border-top:1px solid var(--linha);}
 .pr-dot{position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-4px 0 0 -4px;border-radius:50%;background:#ffc36b;box-shadow:0 0 14px #ffc36b;animation:prDot 8s linear infinite;}
 @keyframes prDot{from{transform:rotate(0deg) translateX(118px) rotate(0deg);}to{transform:rotate(360deg) translateX(118px) rotate(-360deg);}}
 .logo-badge{transform:perspective(200px) rotateY(20deg);}
+/* destaque da homenagem */
+.homenagem-destaque{background:#0e1320;border-bottom:1px solid var(--linha);}
+.homenagem-destaque .container{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:48px;align-items:center;max-width:960px;}
+.homenagem-destaque img{border-radius:var(--radius);border:1px solid var(--linha);}
+@media(max-width:700px){.homenagem-destaque .container{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -335,6 +340,7 @@ footer{background:#070a10;border-top:1px solid var(--linha);}
       </div>
     </a>
     <nav>
+      <a href="homenagem/">Homenagem</a>
       <a href="#roteiros">Roteiros</a>
       <a href="#galeria">Galeria</a>
       <a href="#grupos">Grupos</a>
@@ -391,6 +397,19 @@ footer{background:#070a10;border-top:1px solid var(--linha);}
           </div>
         </div>
       </div>
+  </div>
+</section>
+
+<!-- HOMENAGEM -->
+<section class="homenagem-destaque">
+  <div class="container">
+    <a href="homenagem/"><img src="homenagem/entrega-da-homenagem.jpg" alt="Paulo Rogério recebe a homenagem da Câmara Municipal" loading="lazy"></a>
+    <div>
+      <div class="secao-tag">Homenagem</div>
+      <h2 class="secao-titulo">Câmara de Poços de Caldas homenageia o Thiquinho</h2>
+      <p class="secao-sub">Paulo Rogério recebe voto de congratulações pela dedicação ao turismo e à divulgação da cidade.</p>
+      <a class="btn-primario" href="homenagem/" style="margin-top:24px;">Ver a homenagem →</a>
+    </div>
   </div>
 </section>
 
